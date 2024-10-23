@@ -26,9 +26,26 @@ select, input, textarea {
     - Add a bottom margin of 35px
     - Add a padding of 25px to thicken navbar
     */
-}
+    background-color: #f9a857;
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    margin-bottom: 35px;
+    padding: 25px;
+    text-decoration: none;
+    color:whitesmoke;
+    font-size: 30px;
+    font-weight:bold;
+    
+
+}  
+
 
 .title a {
+    color: white;
+    font-weight: bold;
+    font-size: 25px;
+    text-decoration: none;
     /*
     - Change font color to white
     - Set font size to 25px
@@ -38,6 +55,12 @@ select, input, textarea {
 }
 
 .navButtons a {
+    padding: 14px;
+    border-color: white;
+    border-radius: 1px;
+    text-decoration: none;
+    
+
     /*
     - Add padding of 14px
     - Add 1px solid white border 
@@ -55,6 +78,12 @@ h2 {
 
 /* Trips Section Styling */
 .tripsContainer {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    width: 80%
+    
 /*
   - Allow for a flexible box layout where child elements (trip boxes) will be aligned
   - Center the trip boxes horizontally within the container
@@ -67,6 +96,13 @@ h2 {
 
   
 .tripBox {
+    flex: 1;
+    padding: 20px;
+    background-color: orange;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+
 /* 
   - Make each trip box take an equal portion of the container space
   - Add a 20px padding inside each trip box for spacing content
