@@ -15,11 +15,16 @@ HINT: Use * to multiply two numbers, and feel free to use multiple
 console.log statements. Test your function when you're done!
 */
 function logTrip(tripName, tripLen, costPerDay){
-
+    console.log("Trip Name: " + tripName)
+    console.log("Total Cost: " + tripLen * costPerDay)
+    
 }
+
+
 
 /* Uncomment the line below to call the function. */
 // logTrip("Thanksgiving in Japan", 1, 500);
+logTrip("Thanksgiving in Japan", 1, 500 )
 
 
 /*
@@ -34,10 +39,15 @@ let tripObject = {
     name: "Thanksgiving in Japan",
     tripLen: 1,
     costPerDay: 500,
+
+
 };
 
 /* EDIT TRIPOBJECT HERE: */
+tripObject.tripLen = 3;
+tripObject.costPerDay = 360;
 
+console.log(tripObject);
 
 
 ///////////////////////////
@@ -65,6 +75,20 @@ const tripObject2 = {
     numTravellers: 6,
 }
 /* MAKE YOUR FUNCTION HERE */
+function cheaperTrip(trip1, trip2){
+    let trip1Cost = trip1.tripLen * trip1.costPerDay / trip1.numTravellers;
+    let trip2Cost = trip2.tripLen * trip2.costPerDay / trip2.numTravellers;
+
+    if (trip1Cost > trip2Cost){
+        return trip2Cost;
+    }
+    else{
+        return trip1Cost;
+    }
+}
+
+
+  
 
 
 ///////////////////////////
@@ -95,6 +119,15 @@ const destinations = [
 ]
 
 /* MAKE YOUR FUNCTION HERE */
+const isTripIncluded = (destinations, targetDestination) => {
+    for (destination of destinations){
+        if (destination === targetDestination){
+            return true;
+        }
+    }
+    return false;
+}
+
 
 
 ///////////////////////////
@@ -103,7 +136,7 @@ const destinations = [
     Uncomment the below line to test out your function.
     Feel free to test whatever target destination you'd like.
 */
-// console.log(isTripIncluded(destinations, ""));
+ console.log(isTripIncluded(destinations, "Honolulu"));
 
 
 /*
@@ -141,8 +174,16 @@ and handles success and errors using .then/catch.
 */ 
 
 // YOUR CODE HERE
+async function fetchExchangeRate(currency1,currency2){
+    let result = await getExchangeRate(currency1,currency2);
+    result.then((successMessage) => (
+        console.log(successMessage)));
+    .catch((errorMessage) => console.log(errorMessage));
+
+}
+
 
 // Example calls:
-// fetchExchangeRate('USD', 'EUR')
-// fetchExchangeRate('USD', 'GBP')  // This should trigger an error
+fetchExchangeRate('USD', 'EUR')
+fetchExchangeRate('USD', 'GBP')  // This should trigger an error
 
