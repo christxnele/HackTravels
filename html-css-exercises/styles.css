@@ -26,7 +26,7 @@ select, input, textarea {
     - Add a bottom margin of 35px
     - Add a padding of 25px to thicken navbar
     */
-    background-color: #f9a857;
+    background-color: #93a983;
     display: flex;
     justify-content: space-between;
     align-items:center;
@@ -98,7 +98,7 @@ h2 {
 .tripBox {
     flex: 1;
     padding: 20px;
-    background-color: orange;
+    background-color: #93a983;
     text-align: center;
     border-radius: 8px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
@@ -146,7 +146,7 @@ h2 {
 .tripForm button {
     padding: 10px;
     font-size: 16px;
-    background-color: #f9a857;
+    background-color: #93a983;
     color: white;
     border: none;
     border-radius: 4px;
@@ -154,5 +154,6 @@ h2 {
 }
 
 .tripForm button:hover {
-    background-color: #e08e38;
+    background-color: #93a983;
 }
+
