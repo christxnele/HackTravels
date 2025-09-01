@@ -7,7 +7,7 @@ const Navbar = () => {
     <div className={styles.navbar}>
       <div className ={styles.title}>
         <div className={styles.tripBox}>
-        <link href="/">HackTravels</link>
+        <Link href="/">HackTravels</Link>
           </div>
           <div className={styles.navButtons}>
             <Link href="/addtrip">Add Trip</Link>
@@ -19,9 +19,6 @@ const Navbar = () => {
   )
 
 
-  // Return your navbar code here
-  // Hint: use your navbar from the HTML workshop
-  // Bonus: you can add an image in the .title div for a logo
   return (
     <div className={styles.navbar}>
       <div className={styles.title}>

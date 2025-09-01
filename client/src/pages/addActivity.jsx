@@ -1,4 +1,8 @@
+import { useState } from "react";
 import styles from "../styles/TripForm.module.css";
+
+const[trips, setTrips] = useState([])
+
 
 const AddActivity = () => {
   return (
